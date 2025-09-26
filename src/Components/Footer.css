@@ -1,0 +1,180 @@
+/* سيتم نقل هذه الأنماط لملف CSS منفصل لاحقًا */
+:root {
+    --main-color: #2c3e50;
+    --text-color: #ffffff;
+    --hover-color: #3498db;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/* أنماط الفوتر */
+.simple-footer {
+    background-color: #1a1a1a;
+    color: var(--text-color);
+    padding: 2rem 0;
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-title {
+    width: 130px;
+    font-size: 1.5rem;
+    margin: 0 auto;
+    font-weight: normal;
+    letter-spacing: 1px;
+    border: 3px solid grey;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    color: white;
+}
+
+.social-icons {
+    margin: 1.5rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.social-icons a {
+    color: var(--text-color);
+    font-size: 3rem;
+    width: 60px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    text-decoration: none
+}
+
+/* ألوان الأيقونات عند hover */
+.social-icons a:hover .fa-telegram {
+    color: #0088cc; /* لون التليجرام */
+    color: #74c0fc; /* لون التليجرام */
+}
+
+.social-icons a:hover .fa-facebook {
+    color:  #1877F2; /* لون الفيسبوك */
+}
+
+.social-icons a:hover .fa-github {
+    color: #778899; /* لون جيت هاب */
+}
+
+.social-icons a:hover .fa-instagram {
+    /* color: #e4405f; لون الإنستجرام */
+
+    /* تدرج ألوان إنستغرام */
+    background: linear-gradient(45deg, 
+        #f09433, 
+        #e6683c, 
+        #dc2743, 
+        #cc2366, 
+        #bc1888);
+    
+    /* قص الخلفية لتناسب شكل النص/الأيقونة */
+    -webkit-background-clip: text;
+    background-clip: text;
+    
+    /* إخفاء اللون الأصلي للأيقونة */
+    color: transparent;
+    
+    /* تأثيرات إضافية (اختياري) */
+    transition: transform 0.3s ease;
+}
+
+.social-icons a .fa-instagram:hover {
+    transform: translateY(-3px); /* حركة بسيطة عند التحويم */
+
+}
+
+.social-icons a:hover .fa-linkedin {
+    color: #0077B5; /* لون لينكد إن */
+}
+
+.social-icons a i {
+    transition: all 0.3s ease;
+}
+
+.social-icons a i:hover {
+    transform: translateY(-3px);
+}
+
+.footer-links {
+    margin-top: 1rem;
+}
+
+.footer-links a {
+    color: var(--text-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 1.2rem;
+}
+
+.footer-links a:hover {
+    color: var(--hover-color);
+}
+
+.separator {
+    margin: 0 10px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* التكيف مع أحجام الشاشات المختلفة */
+@media (max-width: 768px) {
+    .footer-title {
+        font-size: 1.5rem;
+    }
+    
+    .social-icons {
+        gap: 1rem;
+    }
+    
+    .social-icons a {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .simple-footer {
+        padding: 1.5rem 0;
+    }
+    
+    .footer-title {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+    }
+    
+    .social-icons {
+        flex-wrap: wrap;
+        gap: 0.8rem;
+    }
+    
+    .footer-links {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .separator {
+        display: none;
+    }
+}

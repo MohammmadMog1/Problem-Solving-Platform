@@ -1,0 +1,134 @@
+.ProblemListMain {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.child {
+  width: 100%;
+}
+
+/* ====== Table Wrapper ====== */
+.par-table {
+  width: 100%;
+}
+
+.ch-table {
+  border-collapse: collapse;
+  width: 95%;
+  margin: 20px auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  background-color: #fff;
+}
+
+/* ====== Table Header ====== */
+.ch-table thead tr {
+  background-color: #7e9fd62c;
+}
+
+.ch-table thead tr th {
+  color: #024e96;
+  font-size: 15px;
+  padding: 12px;
+  border: 2px solid #024e96;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ====== Table Body ====== */
+.ch-table tbody tr {
+  transition: background 0.2s ease-in-out;
+}
+
+.ch-table tbody tr:hover {
+  background-color: rgba(2, 78, 150, 0.06);
+}
+
+.ch-table td {
+  text-align: center;
+  border: 2px solid #024e96;
+  padding: 10px;
+  font-size: 14px;
+  color: #333;
+  vertical-align: middle;
+}
+
+/* ====== Description Column ====== */
+.ch-table td.description-cell {
+  max-width: 250px; /* عرض ثابت */
+  white-space: normal;
+  overflow-y: auto; /* سكرول عمودي عند النص الطويل */
+  max-height: 100px; /* ارتفاع ثابت */
+  padding: 8px;
+  text-align: left; /* النص يكون يسار */
+}
+
+/* ====== Tags Column ====== */
+.tags-cell {
+  display: flex;
+  flex-wrap: wrap; /* يسمح بالنزول لسطر جديد لو المكان ضاق */
+  justify-content: center;
+  gap: 6px;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+  .ch-table {
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .ch-table th,
+  .ch-table td {
+    padding: 6px;
+  }
+
+  .ch-table td.description-cell {
+    max-width: 180px;
+    max-height: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ch-table {
+    font-size: 12px;
+  }
+
+  .ch-table th,
+  .ch-table td {
+    padding: 5px;
+  }
+
+  .ch-table td.description-cell {
+    max-width: 150px;
+    max-height: 70px;
+  }
+}
+/* after */
+
+.table-wrapper {
+  background-color: #fff;
+  border-radius: 10px;
+  width: 95%;
+  margin: auto;
+  padding: 15px;
+  box-shadow: 7px 7px 15px 1px #00000024;
+}
+
+.table-title {
+  padding: 10px;
+  margin: 0 0 10px 10px;
+  color: #024e96;
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ch-table td.id-cell {
+  font-weight: bold;
+  color: #024e96;
+}
+

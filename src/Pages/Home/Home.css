@@ -1,0 +1,144 @@
+/* Home page styles aligned with existing app style */
+:root {
+  --bg: #f8fafc;
+  --card-bg: #fff;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --shadow: 7px 7px 15px 1px #00000024;
+  --accent: #024e96;
+}
+
+/* Main card wrapper (like table-wrapper/submission-card) */
+.home-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  width: 95%;
+  margin: auto;
+  box-shadow: var(--shadow);
+  padding-bottom: 20px;
+}
+
+/* Stats grid */
+.stats-grid {
+  width: 100%;
+  max-width: 1000px;
+  padding: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+.stat-card {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 14px;
+  border: 1px solid var(--border);
+}
+.stat-card .stat-label {
+  color: #6b7280;
+}
+.stat-card .stat-value {
+  font-weight: 800;
+  font-size: 24px;
+  color: var(--accent);
+}
+
+/* Two lists grid */
+.lists-grid {
+  width: 100%;
+  max-width: 1000px;
+  padding: 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+@media (max-width: 900px) {
+  .lists-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.list-card {
+  background: #f8f8f8;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  padding: 12px;
+}
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.list-title {
+  margin: 0;
+  color: var(--accent);
+}
+
+/* Optional: list items */
+.list-item {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+}
+.list-item + .list-item {
+  margin-top: 8px;
+}
+.list-item .item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.list-item .item-meta {
+  color: #555;
+  margin-top: 6px;
+  font-size: 13px;
+}
+.list-item .item-submeta {
+  color: #6b7280;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* Welcome card styles */
+.welcome-card {
+  width: 100%;
+  max-width: 1000px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: var(--shadow);
+}
+.welcome-card__bar {
+  height: 6px;
+  background: linear-gradient(90deg, #1e88e5, #10b981);
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+.welcome-title {
+  margin: 0;
+  color: var(--accent);
+}
+.welcome-subtitle {
+  margin: 6px 0 10px;
+  color: #555;
+}
+.welcome-actions {
+  display: flex;
+  gap: 8px;
+}
+.welcome-btn {
+  background: #1e88e5;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+}
+.welcome-btn--green {
+  background: #10b981;
+}
